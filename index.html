@@ -1,151 +1,127 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-81D6829LG0');
-</script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-81D6829LG0');
+  </script>
 
   <meta charset="utf-8">
-  <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
-  <!-- Replace the content tag with appropriate information -->
-  <meta name="description" content="We present PDFed, a decentralized, aggregator-free, and asynchronous federated learning protocol for training image diffusion models using a public blockchain. In general, diffusion models are prone to memorization of training data, raising privacy and ethical concerns (e.g., regurgitation of private training data in generated images)."/>
-  <meta property="og:description" content="We present PDFed, a decentralized, aggregator-free, and asynchronous federated learning protocol for training image diffusion models using a public blockchain. In general, diffusion models are prone to memorization of training data, raising privacy and ethical concerns (e.g., regurgitation of private training data in generated images)."/>
-  <meta property="og:url" content="https://andrewjohngilbert.github.io/PDFed/"/>
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
-  <meta property="og:image" content="assets/PDFed_Teaser.png" />
-  <meta property="og:image:width" content="1200"/>
-  <meta property="og:image:height" content="630"/>
-
-
-  <meta name="twitter:title" content="PDFed: Privacy-Preserving and Decentralized Asynchronous Federated Learning for Diffusion Models">
-  <meta name="twitter:description" content="We present PDFed, a decentralized, aggregator-free, and asynchronous federated learning protocol for training image diffusion models using a public blockchain. In general, diffusion models are prone to memorization of training data, raising privacy and ethical concerns (e.g., regurgitation of private training data in generated images).">
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
-  <meta name="twitter:image" content="asserts/PDFed_Teaser.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <!-- Keywords for your paper to be indexed by-->
-  <meta name="keywords" content="Federated Learning, Diffusion Models, Blockchain, Data Privacy,Decentralized AI, Privacy-preserving Machine Learning,Andrew Gilbert, Kar Balan, John Collomosse">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-
   <title>PDFed: Privacy-Preserving and Decentralized Asynchronous Federated Learning for Diffusion Models</title>
-  <link rel="icon" type="image/x-icon" href="static/images/favicon-32x32.png">
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
-  rel="stylesheet">
+  <meta name="description" content="We present PDFed, a decentralized, aggregator-free, and asynchronous federated learning protocol for training image diffusion models using a public blockchain.">
+  <meta name="keywords" content="Federated Learning, Diffusion Models, Blockchain, Data Privacy,Decentralized AI, Privacy-preserving Machine Learning,Andrew Gilbert, Kar Balan, John Collomosse">
+  <meta name="author" content="Kar Balan, Andrew Gilbert, John Collomosse">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/PDFed/">
 
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/PDFed/">
+  <meta property="og:title" content="PDFed: Privacy-Preserving and Decentralized Asynchronous Federated Learning for Diffusion Models">
+  <meta property="og:description" content="We present PDFed, a decentralized, aggregator-free, and asynchronous federated learning protocol for training image diffusion models using a public blockchain.">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/PDFed/assets/PDFed_TeaserWide.jpg">
+  <meta property="og:image:width" content="1566">
+  <meta property="og:image:height" content="300">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PDFed: Privacy-Preserving and Decentralized Asynchronous Federated Learning for Diffusion Models">
+  <meta name="twitter:description" content="We present PDFed, a decentralized, aggregator-free, and asynchronous federated learning protocol for training image diffusion models using a public blockchain.">
+  <meta name="twitter:image" content="https://andrewjohngilbert.github.io/PDFed/assets/PDFed_TeaserWide.jpg">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="PDFed: Privacy-Preserving and Decentralized Asynchronous Federated Learning for Diffusion Models">
+  <meta name="citation_author" content="Kar Balan">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_author" content="John Collomosse">
+  <meta name="citation_publication_date" content="2024">
+  <meta name="citation_conference_title" content="Conference on Visual Media Production (CVMP)">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/PDFed/assets/PDFed_CVMPPaper.pdf">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "PDFed: Privacy-Preserving and Decentralized Asynchronous Federated Learning for Diffusion Models",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Kar Balan"
+      },
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      },
+      {
+        "@type": "Person",
+        "name": "John Collomosse"
+      }
+    ],
+    "datePublished": "2024",
+    "url": "https://andrewjohngilbert.github.io/PDFed/",
+    "description": "We present PDFed, a decentralized, aggregator-free, and asynchronous federated learning protocol for training image diffusion models using a public blockchain.",
+    "image": "https://andrewjohngilbert.github.io/PDFed/assets/PDFed_TeaserWide.jpg",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "Conference on Visual Media Production (CVMP)"
+    }
+  }
+  </script>
+
+  <link rel="icon" type="image/png" href="static/images/favicon-32x32.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
-  <link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <link rel="stylesheet" href="static/css/project.css">
   <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script src="static/js/bulma-carousel.min.js"></script>
-  <script src="static/js/bulma-slider.min.js"></script>
-  <script src="static/js/index.js"></script>
+  <script defer src="static/js/project.js"></script>
 </head>
-<body>
+<body class="project-page">
 
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
+    </div>
+  </div>
 
-
-  <section class="hero">
-    <div class="hero-body">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered">
-          <div class="column has-text-centered">
-            <h1 class="title is-1 publication-title">PDFed: Privacy-Preserving and Decentralized Asynchronous Federated Learning for Diffusion Models</h1>
-            <div class="is-size-5 publication-authors">
-              <!-- Paper authors -->
-              <span class="author-block">
-                <a href="F" target="_blank">Kar Balan</a><sup>[1]</sup>,</span>
-                  <span class="author-block">
-                    <a href="https://andrewjohngilbert.github.io/" target="_blank">Andrew Gilbert</a><sup>[1]</sup>,</span>
-                  <span class="author-block">
-                    <a href="http://personal.ee.surrey.ac.uk/Personal/J.Collomosse/" target="_blank">John Collomosse</a><sup>[1,2]</sup>
-                  </span>
-                  </div>
-
-                  <div class="is-size-5 publication-authors">
-                    <span class="author-block">Unviersity of Surrey<sup>[1]</sup>, Adobe Research<sup>[2]</sup><br><a href="https://www.cvmp-conference.org/2024/" target="_blank">Conference on Visual Media Production 2024</a></span>
-                
-                  </div>
-
-
-                  <div class="column has-text-centered">
-                    <div class="publication-links">
-                         <!-- Arxiv PDF link -->
-                      <span class="link-block">
-                        <a href="https://andrewjohngilbert.github.io/PDFed/assets/PDFed_CVMPPaper.pdf" target="_blank"
-                        class="external-link button is-normal is-rounded is-dark">
-                        <span class="icon">
-                          <i class="fas fa-file-pdf"></i>
-                        </span>
-                        <span>Paper</span>
-                      </a>
-                    </span>
-
-                    <!-- Poster PDF link -->
-                     <!--
-                   <span class="link-block">
-                      <a href="assets/DEAR HCV Poster.pdf" target="_blank"
-                      class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-file-pdf"></i>
-                      </span>
-                      <span>Poster</span>
-                    </a>
-                  </span>
-                -->
- 
-                  <!-- Github link -->
-                   <!--
-                <span class="link-block">
-                    <a href="https://github.com/SadeghRahmaniB/DEAR" target="_blank"
-                    class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fab fa-github"></i>
-                    </span>
-                    <span>Code</span>
-                  </a>
-                </span>
-                -->
-              
-
-                
-            </div>
-          </div>
-        </div>
+  <main>
+  <header class="project-header">
+    <div class="container">
+      <h1 class="publication-title">PDFed: Privacy-Preserving and Decentralized Asynchronous Federated Learning for Diffusion Models</h1>
+      <div class="publication-authors">
+        <span class="author-block"><a href="https://www.linkedin.com/in/kar-balan/" target="_blank" rel="noopener">Kar Balan</a><sup>1</sup>,</span>
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a><sup>1</sup>,</span>
+        <span class="author-block"><a href="https://www.surrey.ac.uk/people/john-collomosse" target="_blank" rel="noopener">John Collomosse</a><sup>1,2</sup></span>
+      </div>
+      <div class="affiliations">
+        <span><sup>1</sup> University of Surrey</span>
+        <span><sup>2</sup> Adobe Research</span>
+      </div>
+      <p class="venue"><a href="https://www.cvmp-conference.org/2024/" target="_blank" rel="noopener">Conference on Visual Media Production (CVMP) 2024</a></p>
+      <div class="publication-links">
+        <a class="button" href="assets/PDFed_CVMPPaper.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
       </div>
     </div>
-  </div>
-</section>
+  </header>
 
-
-<!-- Teaser Image-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section is-tight">
+    <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="assets/PDFed_TeaserWide.jpg">
-      <h2 class="subtitle has-text-centered">
-        Data memorization presents a privacy challenge for the federated training of diffusion models, where private data can be regurgitated as training progresses. PDFed proposes a novel measure and mitigation of this behavior through an aggregator-free distributed training protocol using distributed ledger technology (DLT), or blockchain’ that we later show reduces data memorization.
-      </h2>
+      <img src="assets/PDFed_TeaserWide.jpg" alt="Data memorization presents a privacy challenge for the federated training of diffusion models, where private data can be regurgitated as training progresses" width="1566" height="300">
+      <p class="figure-caption is-long">Data memorization presents a privacy challenge for the federated training of diffusion models, where private data can be regurgitated as training progresses. PDFed proposes a novel measure and mitigation of this behavior through an aggregator-free distributed training protocol using distributed ledger technology (DLT), or blockchain’ that we later show reduces data memorization.</p>
     </div>
   </div>
-</section>
-<!-- End teaser video -->
+  </section>
 
-<!-- Paper abstract -->
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
+  <section class="section is-band" id="abstract">
+    <div class="container is-max-desktop">
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-3">Abstract</h2>
@@ -157,91 +133,53 @@
       </div>
     </div>
   </div>
-</section>
-<!-- End paper abstract -->
+  </section>
 
-<!-- PDFed_System.jpg -->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section">
+    <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="assets/PDFed_System.jpg">
-      <h2 class="subtitle has-text-centered">
-        System Architecture: client nodes, holding private training/validation data, interact with the federated learning task smart contract deployed on an Ethereum blockchain. The system design allows nodes to participate asynchronously, contributing to model evaluation and selection while retaining autonomy over training strategies and resource usage. The model weights are stored on peer-to-peer solution IPFS, accompanied by C2PA manifests. An example manifest is included on the left - a client node describes a model contribution within PDFed. Highlighted in yellow - C2PA supports specifying ingredient assets; in this case, the IPFS storage CID of the model chosen for further training is included. Green - this designation enables the client node to describe the submitted model’s training steps. Blue - using the crypto.addresses assertion, the client node specifies their blockchain wallet address, where payments may be sent as a reward for their contributions to model training.
-      </h2>
+      <h2 class="title is-3">System architecture</h2>
+      <img src="assets/PDFed_System.jpg" alt="System Architecture: client nodes, holding private training/validation data, interact with the federated learning task smart contract deployed on an…" width="1172" height="510" loading="lazy">
+      <p class="figure-caption is-long">System Architecture: client nodes, holding private training/validation data, interact with the federated learning task smart contract deployed on an Ethereum blockchain. The system design allows nodes to participate asynchronously, contributing to model evaluation and selection while retaining autonomy over training strategies and resource usage. The model weights are stored on peer-to-peer solution IPFS, accompanied by C2PA manifests. An example manifest is included on the left - a client node describes a model contribution within PDFed. Highlighted in yellow - C2PA supports specifying ingredient assets; in this case, the IPFS storage CID of the model chosen for further training is included. Green - this designation enables the client node to describe the submitted model’s training steps. Blue - using the crypto.addresses assertion, the client node specifies their blockchain wallet address, where payments may be sent as a reward for their contributions to model training.</p>
     </div>
   </div>
-</section>
-<!-- End PDFed_System.jpg -->
+  </section>
 
-<!-- PDFed_ResultGraphs -->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section is-band">
+    <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="assets/PDFed_ResultGraphs.jpg">
-      <h2 class="subtitle has-text-centered">
-        Left: All metrics reported on the baseline experiment evaluated along the training process on the entire CIFAR-10 dataset. Right: a) were trained with the objective 𝐿𝐹𝐿𝐷+𝐹𝐼𝐷 and b) were trained with the objective 𝐿𝑄−𝑁 , for experiments with 2 and 6 client nodes. The scores represented are Q-N score (green), AuthPct (red), FLD (pink), and 𝐶𝑇 (blue). Our proposed training method using 𝐿𝑄−𝑁 decreases memorization and our proposed Q-N metric is more sensitive to recognizing memorization behavior than all other metrics.
-      </h2>
+      <h2 class="title is-3">Results</h2>
+      <img src="assets/PDFed_ResultGraphs.jpg" alt="Left: All metrics reported on the baseline experiment evaluated along the training process on the entire CIFAR-10 dataset" width="3794" height="1381" loading="lazy">
+      <p class="figure-caption is-long">Left: All metrics reported on the baseline experiment evaluated along the training process on the entire CIFAR-10 dataset. Right: a) were trained with the objective 𝐿𝐹𝐿𝐷+𝐹𝐼𝐷 and b) were trained with the objective 𝐿𝑄−𝑁 , for experiments with 2 and 6 client nodes. The scores represented are Q-N score (green), AuthPct (red), FLD (pink), and 𝐶𝑇 (blue). Our proposed training method using 𝐿𝑄−𝑁 decreases memorization and our proposed Q-N metric is more sensitive to recognizing memorization behavior than all other metrics.</p>
     </div>
   </div>
-</section>
-<!-- PDFed_ResultGraphs -->
+  </section>
 
-
-<!-- Paper poster -->
-<!--
-  <section class="hero is-small is-light">
-  <div class="hero-body">
+  <section class="section" id="BibTeX">
     <div class="container">
-      <h2 class="title">Poster</h2>
-
-      <iframe  src="assets/DEAR HCV Poster.pdf" width="100%" height="1000">
-          </iframe>
-        
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@inproceedings{Balan:PDFed:CVMP:2024,
+  author    = {Balan, Kar and Gilbert, Andrew and Collomosse, John},
+  title     = {PDFed: Privacy-Preserving and Decentralized Asynchronous Federated Learning for Diffusion Models},
+  booktitle = {Conference on Visual Media Production (CVMP'24)},
+  year      = {2024}
+}</code></pre>
       </div>
     </div>
   </section>
--->
-<!--End paper poster -->
-
-
-<!--BibTex citation -->
-  <section class="section" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <h2 class="title">BibTeX</h2>
-      <pre><code>@inproceedings{Balan:PDFed:CVMP:2024,
-        AUTHOR = Balan, Kar and Gilbert, Andrew and Collomosse, John",
-        TITLE = "PDFed: Privacy-Preserving and Decentralized Asynchronous Federated Learning for Diffusion Models",
-        BOOKTITLE = "Conference on Visual Media Production (CVMP'24)",
-        YEAR = "2024",
-        }</code></pre>
-    </div>
-</section>
-<!--End BibTex citation -->
-
+  </main>
 
   <footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FPDFed%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FPDFed%2F&amp;text=PDFed%3A%20Privacy-Preserving%20and%20Decentralized%20Asynchronous%20Federated%20Learning%20for%20Diffusion%20Models" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
 
-          <p>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-            You are free to borrow the of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
-            Commons Attribution-ShareAlike 4.0 International License</a>.
-          </p>
-
-        </div>
-      </div>
-    </div>
-  </div>
-</footer>
-
-<!-- Statcounter tracking code -->
-  
-<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
-
-    <!-- End of Statcounter Code -->
-
-  </body>
-  </html>
+</body>
+</html>
